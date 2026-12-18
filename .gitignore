@@ -1,0 +1,9 @@
+# Maquette de référence tierce (non utilisée par l'application)
+tamplate/
+
+.env
+*.log
+vendor/
+.vscode/
+Thumbs.db
+.DS_Store
